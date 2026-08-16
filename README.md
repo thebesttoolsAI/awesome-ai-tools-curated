@@ -84,6 +84,7 @@ While other directories dump 26,849+ AI tools on you, we focus on **quality cura
 | **Luma Dream Machine** | AI-powered 3D video generation | 3D Video | [lumalabs.ai](https://lumalabs.ai) |
 | **Stable Video Diffusion** | Open-source AI video generation | Open Source | [stability.ai](https://stability.ai) |
 | **Pictory** | AI video creation from text and articles | Content Video | [pictory.ai](https://pictory.ai) |
+| **videos.social** | Turn blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included. | Content Video | [videos.social](https://videos.social/?utm_source=thebesttoolsai-awesome-ai-tools-curated&utm_medium=directory&utm_campaign=listing-wave-d) |
 | **InVideo AI** | AI-powered video creation and editing | Video Editing | [invideo.io](https://invideo.io) |
 | **Fliki** | Text-to-video with AI voices and visuals | Content Video | [fliki.ai](https://fliki.ai) |
 
