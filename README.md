@@ -120,6 +120,7 @@ While other directories dump 26,849+ AI tools on you, we focus on **quality cura
 | **Monday.com AI** | Intelligent project management platform | Project Management | [monday.com](https://monday.com) |
 | **Salesforce Einstein** | AI-powered CRM and sales automation | CRM | [salesforce.com](https://salesforce.com) |
 | **Otter.ai** | AI meeting transcription and note-taking | Meetings | [otter.ai](https://otter.ai) |
+| **ReMynd** | macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support. | Productivity | [remyndai.com](https://remyndai.com) |
 
 **[📈 Discover business automation tools →](https://thebesttools.ai/ai-business-productivity)**
 
